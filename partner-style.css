@@ -1,0 +1,72 @@
+:root {
+  --partner-ink: #29312e;
+  --partner-muted: #646763;
+  --partner-line: #eee9ef;
+  --partner-pink: #f5a6c8;
+  --partner-purple: #9b5de5;
+}
+.partner-page .hero { max-width: 760px; margin-inline: auto; }
+.partner-page .site-logo { font-size: 13px; letter-spacing: .01em; }
+.partner-page .site-logo .logo-sub { font-size: 12px; margin-top: 3px; color: #646464; }
+.partner-page .header-cta { font-size: 13px; padding: 10px 13px; }
+.partner-page .site-header .wrap { max-width: 760px; }
+.partner-intro { padding: 20px 20px 24px; text-align: center; background: #fff; }
+.partner-lockup { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); align-items: center; gap: 14px; max-width: 410px; min-height: 86px; margin: 0 auto 12px; }
+.partner-cross { color: #9f8c9d; font: 300 26px/1 Arial, sans-serif; }
+.partner-logo-frame { display: flex; align-items: center; justify-content: center; width: 100%; height: 86px; overflow: hidden; }
+.partner-logo { display: block; width: 100%; height: 86px; object-fit: contain; }
+.partner-logo-frame--famm .partner-logo { filter: contrast(1.4); }
+.partner-logo-frame--shelikes { position: relative; }
+.partner-logo-frame--shelikes .partner-logo { position: absolute; top: 50%; left: 50%; width: 115%; height: auto; max-width: none; transform: translate(-50%, -56%); }
+.merone-mark { display: flex; align-items: center; justify-content: center; gap: 5px; color: #37303c; font-family: 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif; font-size: clamp(23px, 6.2vw, 32px); font-weight: 700; letter-spacing: .015em; white-space: nowrap; }
+.merone-crown { width: 30px; height: 30px; flex: none; }
+.partner-name { color: var(--partner-ink); font: 700 clamp(17px, 4.4vw, 24px)/1.2 'Yu Gothic', sans-serif; letter-spacing: .01em; }
+.partner-name--lili { font-size: 36px; letter-spacing: .06em; }
+.partner-audience { display: inline-block; margin: 0; padding: 9px 20px; border-radius: 4px; background: #faf2f9; color: #6d476f; font-size: clamp(14px, 3.8vw, 17px); font-weight: 700; line-height: 1.6; }
+.partner-photo { margin: 0; background: #f4f1f5; }
+.partner-photo img { display: block; width: 100%; height: auto; }
+.partner-handwrite { padding: 20px 25px 0; text-align: center; background: linear-gradient(#fff8fb, #fff); }
+.partner-handwrite img { display: block; width: min(100%, 350px); height: auto; margin: 0 auto; }
+.partner-page--bucketlist .hero-body, .partner-page--lili .hero-body { padding-top: 16px; }
+.partner-page :focus-visible { outline: 3px solid #6a2c9a; outline-offset: 4px; }
+.partner-page .coel-profit .p-val { font-size: clamp(18px, 5.4vw, 28px); line-height: 1.4; }
+.partner-page .coel-calc-cell .val { line-height: 1.4; }
+@media (max-width: 360px) {
+  .partner-lockup { gap: 8px; grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr); }
+  .merone-crown { width: 24px; height: 24px; }
+  .partner-page .site-logo { font-size: 12px; }
+  .partner-page .header-cta { font-size: 12px; padding: 10px; }
+  .partner-audience { padding-inline: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-page { scroll-behavior: auto; }
+  .partner-page *, .partner-page *::before, .partner-page *::after { animation: none !important; transition: none !important; }
+  .partner-page .reveal { opacity: 1; transform: none; }
+}
+
+/* The review index lives at partners.html so it cannot replace the original home page. */
+.review-page { margin: 0; background: #fcf9fc; color: var(--partner-ink); font-family: 'Yu Gothic', 'Hiragino Kaku Gothic ProN', sans-serif; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+.review-page * { box-sizing: border-box; }
+.review-wrap { max-width: 1060px; margin: 0 auto; padding: 48px 24px 28px; }
+.review-header { margin-bottom: 36px; }
+.review-brand { color: #9b5de5; font-size: 20px; font-weight: 700; letter-spacing: .05em; }
+.review-header h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.5; margin: 10px 0 14px; }
+.review-header p { margin: 0; color: var(--partner-muted); font-size: 16px; }
+.review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.review-card { display: block; overflow: hidden; color: inherit; text-decoration: none; background: #fff; border: 1px solid var(--partner-line); border-radius: 14px; transition: transform .18s ease, box-shadow .18s ease; }
+.review-card:hover { transform: translateY(-2px); box-shadow: 0 8px 26px #51335110; }
+.review-card:focus-visible { outline: 3px solid #6a2c9a; outline-offset: 4px; }
+.review-mark { display: flex; align-items: center; justify-content: center; height: 180px; padding: 28px; background: #fff; }
+.review-mark img { max-width: 100%; max-height: 120px; object-fit: contain; }
+.review-mark--famm img { filter: contrast(1.4); }
+.review-photo { height: 180px; overflow: hidden; background: #f4eff5; }
+.review-photo img { width: 100%; height: 100%; object-fit: contain; }
+.review-card-body { padding: 20px; border-top: 1px solid var(--partner-line); }
+.review-card h2 { margin: 0 0 6px; font-size: 20px; }
+.review-card h2 span { font-size: 14px; color: var(--partner-muted); font-weight: 400; }
+.review-card p { margin: 0 0 16px; font-size: 14px; min-height: 50px; }
+.review-open { display: inline-block; font-size: 14px; font-weight: 700; color: #744391; padding: 5px 0; border-bottom: 1px solid #d9c3e3; }
+.review-footer { display: flex; gap: 16px; justify-content: space-between; align-items: center; margin-top: 32px; color: var(--partner-muted); font-size: 13px; }
+.review-footer a { color: #744391; }
+@media (max-width: 800px) { .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .review-grid { grid-template-columns: 1fr; } .review-wrap { padding: 32px 20px; } .review-footer { display: block; } .review-card p { min-height: 0; } }
